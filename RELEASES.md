@@ -66,3 +66,4 @@ One line per published release, newest last.
 - tui-v0.26.0: source 8c260582a3f39e560822479cefb77b3f02a3660b
 - tui-v0.27.0 (2026-10-27T16:46Z)
 - tui-v0.27.1: source c58877a0d1e94b0aee1fd833d7050983502d67da
+- tui-v0.28.0: source 7468a7d96d610c9a11d4b6aa730718c0bf6455ba
